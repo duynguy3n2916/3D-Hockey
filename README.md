@@ -4,9 +4,8 @@ A 3D Hockey game built with Three.js where players compete against an AI opponen
 
 ## 🎮 Play Now
 
-[![Play Game](https://img.shields.io/badge/Play-Game-brightgreen?style=for-the-badge)](https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/)
+[![Play Game](https://img.shields.io/badge/Play-Game-brightgreen?style=for-the-badge)](https://duynguy3n2916.github.io/3D-Hockey/)
 
-**Replace `YOUR_USERNAME` and `YOUR_REPO_NAME` with your GitHub username and repository name**
 
 ## ✨ Features
 
@@ -35,14 +34,6 @@ A 3D Hockey game built with Three.js where players compete against an AI opponen
 - JavaScript (Vanilla)
 - Three.js (3D Graphics)
 
-## 📦 Setup for GitHub Pages
-
-1. Push your code to GitHub repository
-2. Go to repository **Settings** → **Pages**
-3. Select **Source**: `main` branch (or `master`)
-4. Click **Save**
-5. Your game will be available at: `https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/`
-
 ## 📁 Project Structure
 
 ```
@@ -61,9 +52,6 @@ A 3D Hockey game built with Three.js where players compete against an AI opponen
 - Puck bounces off walls and paddles
 - Use mouse to move your paddle within your half
 
-## 📝 License
-
-This project is open source and available under the MIT License.
 
 ---
 
