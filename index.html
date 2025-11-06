@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hockey Game</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+ </head>
+ <body>
+  <div id="game-container">
+   <div id="score-board">
+    <div class="score-item">
+     <div class="score-label" id="player-label">
+      Bạn
+     </div>
+     <div class="score-value" id="player-score">
+      0
+     </div>
+    </div>
+    <div class="score-item">
+     <div class="score-label" id="computer-label">
+      Máy
+     </div>
+     <div class="score-value" id="computer-score">
+      0
+     </div>
+    </div>
+   </div>
+   <div id="difficulty-selector">
+    <h3>Độ khó</h3><button class="difficulty-btn active" data-difficulty="easy">Dễ</button> <button class="difficulty-btn" data-difficulty="medium">Trung bình</button> <button class="difficulty-btn" data-difficulty="hard">Khó</button>
+   </div>
+   <div id="canvas-container"></div>
+   <div id="instructions">
+    Di chuyển chuột để điều khiển gậy hockey trong nửa sân của bạn
+   </div>
+   <div id="start-screen">
+    <h2>Hockey Game</h2>
+    <p>Chọn độ khó bằng phím mũi tên (↑↓)</p>
+    <div id="start-difficulty-display">
+     <span id="start-difficulty-text">Dễ</span>
+    </div>
+    <p id="start-instruction">Nhấn ENTER để bắt đầu</p>
+   </div>
+   <div id="game-over">
+    <h2 id="game-title">Trò chơi kết thúc!</h2>
+    <p id="winner-text"></p>
+    <p id="final-score"></p>
+    <p id="restart-instruction">Nhấn ENTER để chơi lại</p>
+   </div>
+  </div>
+  <script src="game.js"></script>
+ </body>
+</html>
+
